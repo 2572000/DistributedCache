@@ -1,0 +1,32 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+@BaseUrl=https://localhost:7052
+
+### Get All Product 
+GET {{BaseUrl}}/api/product
+
+
+### Get Product By Id
+GET {{BaseUrl}}/api/product/10
+
+
+### Add Product 
+POST {{BaseUrl}}/api/product
+content-type:Application/json
+
+{
+  "name": "Test",
+  "price": 19.99
+}
+
+### Update Product 
+Put {{BaseUrl}}/api/product/10
+content-type:Application/json
+
+{
+  "name": "Mouse",
+  "price": 19.99
+}
+
+### Delete Product 
+Delete {{BaseUrl}}/api/product/16
+
